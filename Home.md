@@ -46,7 +46,7 @@ NOTE: A further explanation of the configuration parameters can be found below
 
 The post processor includes a Spot Marking / Centre Punch / Hole Marking function that produces a small mark at the centre location of each hole. It does this by quickly pulsing the plasma torch on and then off again. This mark can then be used as an alignment aid when drilling. This is especially useful for small holes which are not possible to product on a plasma machine and has the advantage that the holes are perfectly aligned with the rest of the work.
 
-To use the Spot Marking option you will need to create a separate drilling operation for the holes. Choose a generic 3 axis machine for this. The tool is unimportant, any drill will do, but it is very important to make sure the WCS origin for all operations is set to the same WCS location as the plasma operation. Best practice is to use the 'Stock box point' at bottom left top of stock.
+To use the Spot Marking option you will need to create a separate drilling operation for the holes you want to mark. Choose a generic 3 axis machine for this. The tool is unimportant, any drill will do, but it is very important to make sure the WCS origin for all operations is set to the same WCS location as the plasma operation. Best practice is to use the 'Stock box point' at bottom left top of stock.
 
 Also make sure that you drag / drop / create the operations so that the drilling operation is first in the list as each operation is processed in order as displayed. It is important to do your spot marking as the first operation as it prevents your part from being cut out and dropping through the grid before you have spot marked it.
 

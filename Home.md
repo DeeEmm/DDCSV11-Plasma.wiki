@@ -20,13 +20,13 @@ On a windows machine the path is different (sorry cannot help you there)
 - Create a setup using a plasma tool
 - Select the paths you want to cut by clicking on the paths 
 - Make sure that the cut direction arrows are on the outside of the workpiece (or the inside of holes)
+- Set WCS zero as 'stock box top' in setup. (left / bottom / uppermost corner of the stock) 
 - Right click on the operation and select post process
 - Select personal posts from the source dialog
 - Here you should see the post processor file you added above - DDCSV11-Plasma
 - Change the settings for pierce height / pierce delay etc to suit your workpiece.
 - Hit the OK button to create your Gcode.  
 
-NOTE: Set WCS zero as 'stock box top' in setup. (top face of your object) This way when z probe measures face and zeros the Z axis, torch offsets will be correct.
 
 ## Spot Marking
 

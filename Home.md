@@ -1,11 +1,41 @@
-# Basic Usage
+## Configuration
+
+To add the post processor to your machine you will need to copy the file to Fusion360s ‘post’ folder.
+
+On a mac this resides in
+
+Users>MAC USERNAME>Library>Containers>com.autodesk.mas.fusion360>Data>Autodesk>Fusion 360 CAM>Posts
+
+You will need to make hidden files visible to be able to see the Library folder. You can either do this by pressing the OPTION key whilst viewing the ‘Go’ menu in Finder, or you can toggle the visibility of all hidden files by pressing ‘CMD + SHIFT + .’ whist in Finder.
+
+On a windows machine the path is different (sorry cannot help you there)
 
 
-## General
+## Basic Usage
 
-- Copy this file to your Fusion360 'Post' folder on your local machine
-- Select DDCSV Post processor in CAM setup within Fusion 360
-- Adjust parameters in post processor parameters drop down to suit.
+- Make your 2D part in fusion 360
+- Go to the manufacture page
+- Create a setup using a plasma tool
+- Select the paths you want to cut by clicking on the paths 
+- Make sure that the cut direction arrows are on the outside of the workpiece (or the inside of holes)
+- Right click on the operation and select post process
+- Select personal posts from the source dialog
+- Here you should see the post processor file you added above - DDCSV11-Plasma
+- Change the settings for pierce height / pierce delay etc to suit your workpiece.
+- Hit the OK button to create your Gcode.  
+
+NOTE: Set WCS zero as 'stock box top' in setup. (top face of your object) This way when z probe measures face and zeros the Z axis, torch offsets will be correct.
+
+## Spot Marking
+
+To use the Spot Marking option you will need to create a separate drilling operation for the holes. Choose a generic 3 axis machine for this. The tool is unimportant but it is very important to make sure the WCS origin for all operations is set to the same location as the plasma operation. Best practice is to use the 'Stock box point' at bottom left top of stock.
+
+Also make sure that you drag / drop / create the operations so that the drilling operation is first (operations are processed in order shown). This prevents your part from being cut out and dropping through the grid before you have spot marked it.
+
+- After drilling operation has been generated change the operation type to 'cutting' otherwise you will get an error about compatibility
+- Make sure that the parent folder ('Settings') is highlighted when you run the post processor to include all tool paths
+- You will get a warning about multiple path and the WCS - this is normal (Refer note above)
+
 
 ## Parameters
 

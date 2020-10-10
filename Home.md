@@ -1,10 +1,12 @@
-## Configuration
+## Installation
+
+The Post processor is installed locally on the machine running Fusion 360.
 
 To add the post processor to your machine you will need to copy the file to Fusion360s ‘post’ folder.
 
 On a mac this resides in
 
-Users>MAC USERNAME>Library>Containers>com.autodesk.mas.fusion360>Data>Autodesk>Fusion 360 CAM>Posts
+```Users>MAC USERNAME>Library>Containers>com.autodesk.mas.fusion360>Data>Autodesk>Fusion 360 CAM>Posts```
 
 You will need to make hidden files visible to be able to see the Library folder. You can either do this by pressing the OPTION key whilst viewing the ‘Go’ menu in Finder, or you can toggle the visibility of all hidden files by pressing ‘CMD + SHIFT + .’ whist in Finder.
 
@@ -28,16 +30,18 @@ NOTE: Set WCS zero as 'stock box top' in setup. (top face of your object) This w
 
 ## Spot Marking
 
-To use the Spot Marking option you will need to create a separate drilling operation for the holes. Choose a generic 3 axis machine for this. The tool is unimportant but it is very important to make sure the WCS origin for all operations is set to the same location as the plasma operation. Best practice is to use the 'Stock box point' at bottom left top of stock.
+The post processor includes a Spot Marking / Centre Punch / Hole Marking function that produces a small 'divot' at the centre location of the hole. This mark can then be used as an alignment aid when drilling. This is especially useful for small holes which are not possible to product on a plasma machine.
 
-Also make sure that you drag / drop / create the operations so that the drilling operation is first (operations are processed in order shown). This prevents your part from being cut out and dropping through the grid before you have spot marked it.
+To use the Spot Marking option you will need to create a separate drilling operation for the holes. Choose a generic 3 axis machine for this. The tool is unimportant, any drill will do, but it is very important to make sure the WCS origin for all operations is set to the same WCS location as the plasma operation. Best practice is to use the 'Stock box point' at bottom left top of stock.
 
-- After drilling operation has been generated change the operation type to 'cutting' otherwise you will get an error about compatibility
+Also make sure that you drag / drop / create the operations so that the drilling operation is first in the list as each operation is processed in order as displayed. It is important to do your spot marking as the first operation as it prevents your part from being cut out and dropping through the grid before you have spot marked it.
+
+- After the drilling operation has been generated change the operation type to 'cutting' otherwise you will get an error about compatibility
 - Make sure that the parent folder ('Settings') is highlighted when you run the post processor to include all tool paths
 - You will get a warning about multiple path and the WCS - this is normal (Refer note above)
 
 
-## Parameters
+## Configuration Parameters
 
 ### Cut Height
 

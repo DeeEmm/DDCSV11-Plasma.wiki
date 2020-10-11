@@ -61,6 +61,10 @@ Also make sure that you drag / drop / create the operations so that the drilling
 
 Height of torch above workpiece
 
+### Cut Speed
+
+Speed in mm/sec
+
 ### Pierce Delay
 
 Time in milliseconds that the torch is held at the pierce height before moving to next location
@@ -72,6 +76,10 @@ Height of torch above workpiece for pierce operation
 ### Pierce Speed
 
 Speed that torch moves from pierce height to cut height
+
+### Position Speed
+
+Speed of intermediate moves
 
 ### Post Flow Delay
 
